@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+tests/_test_audit_log.json
+.pytest_cache/
+.DS_Store
